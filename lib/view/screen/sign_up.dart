@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:git_flow_demo/view/screen/login_screens/login_screen.dart';
 
 class SignUpScreen extends StatelessWidget {
   const SignUpScreen({super.key});
@@ -66,11 +67,11 @@ class SignUpScreen extends StatelessWidget {
                 const Text("Already have an account? "),
                 TextButton(
                   onPressed: () {
-                    // Navigator.of(context).push(
-                    //   MaterialPageRoute(
-                    //     builder: (context) => const LoginScreen(),
-                    //   ),
-                    // );
+                    Navigator.of(context).push(
+                      MaterialPageRoute(
+                        builder: (context) => const LoginScreen(),
+                      ),
+                    );
                   },
                   child: const Text('Login'),
                 ),
